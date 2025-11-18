@@ -1,4 +1,4 @@
-## aktivitas 10
+# aktivitas 10
 
 ## Link noDomCalculator
 https://bedaarya.github.io/activity-10/NoDomCalculator
